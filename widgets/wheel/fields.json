@@ -1,0 +1,103 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Incentive wheel",
+  "group": "Wheel"
+ },
+ "prizes": {
+  "type": "text",
+  "label": "Prizes (commas between, 2 to 12)",
+  "value": "Hair dye, Pie face, Karaoke, Cat hat, Dance-off, Blanket, Mystery, Chat picks",
+  "group": "Wheel"
+ },
+ "spinsAt": {
+  "type": "text",
+  "label": "Spins at",
+  "value": "$4,000",
+  "group": "Wheel"
+ },
+ "spinsWord": {
+  "type": "text",
+  "label": "Word before it",
+  "value": "Spins at",
+  "group": "Wheel"
+ },
+ "command": {
+  "type": "text",
+  "label": "Chat command to enter",
+  "value": "!enter",
+  "group": "Wheel"
+ },
+ "entriesWord": {
+  "type": "text",
+  "label": "Word after the count",
+  "value": "entries",
+  "group": "Wheel"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Spin for (seconds)",
+  "value": 6,
+  "min": 1,
+  "max": 30,
+  "group": "Wheel"
+ },
+ "resultFor": {
+  "type": "text",
+  "label": "Between the prize and the winner",
+  "value": "for",
+  "group": "Wheel"
+ },
+ "spin": {
+  "type": "button",
+  "label": "Spin",
+  "group": "Wheel"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Clear the entries",
+  "group": "Wheel"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FFB627",
+  "group": "Look"
+ },
+ "currency": {
+  "type": "dropdown",
+  "label": "Currency sign",
+  "value": "$",
+  "options": {
+   "$": "$",
+   "€": "€",
+   "£": "£"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

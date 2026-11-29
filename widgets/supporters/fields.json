@@ -1,0 +1,88 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Top supporters",
+  "group": "Supporters"
+ },
+ "subtitle": {
+  "type": "text",
+  "label": "Small words beside it",
+  "value": "this stream",
+  "group": "Supporters"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Names shown",
+  "value": 5,
+  "min": 3,
+  "max": 5,
+  "step": 1,
+  "group": "Supporters"
+ },
+ "bitsWorth": {
+  "type": "number",
+  "label": "Each 100 bits count as (money)",
+  "value": 1,
+  "min": 0,
+  "group": "Supporters"
+ },
+ "empty": {
+  "type": "text",
+  "label": "Before anyone has given",
+  "value": "Be the first to give",
+  "group": "Supporters"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Supporters"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Start counting again",
+  "group": "Supporters"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FFB627",
+  "group": "Look"
+ },
+ "currency": {
+  "type": "dropdown",
+  "label": "Currency sign",
+  "value": "$",
+  "options": {
+   "$": "$",
+   "€": "€",
+   "£": "£"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

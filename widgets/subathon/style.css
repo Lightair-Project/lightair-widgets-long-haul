@@ -1,0 +1,52 @@
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-800-latin.woff) format('woff');font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow';src:url(fonts/barlow-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow';src:url(fonts/barlow-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow';src:url(fonts/barlow-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Long Haul: navy plates, marigold numbers, Barlow Condensed and Barlow. */
+.w { font-family: 'Barlow', system-ui, sans-serif; font-weight: 600; color: #fff; }
+.cd { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; }
+.stage { position: absolute; inset: 0; }
+.pl { position: absolute; background: var(--plate); border-radius: 18px; box-shadow: inset 0 0 0 2px rgba(255,255,255,.09), 0 10px 30px rgba(0,0,0,.35); animation: lh-up .35s ease-out both; }
+.chip { display: inline-block; flex: none; background: var(--accent); color: var(--ai); border-radius: 8px; padding: 1px 12px; font-size: calc(22px * var(--s)); line-height: 1.3; white-space: nowrap; }
+.mist { color: #B9C4E4; }
+.acc { color: var(--accent); }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trk { background: #1E2D5C; overflow: hidden; }
+.fill { height: 100%; background: var(--accent); }
+.ic { flex: none; }
+.pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,182,39,.16); box-shadow: inset 0 0 0 2px var(--accent); border-radius: 999px; white-space: nowrap; }
+@keyframes lh-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes lh-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lh-pop { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
+.pop { animation: lh-pop .6s ease-out; }
+.reduce-motion .pl { animation: lh-fade .2s both !important; }
+.reduce-motion .pop { animation: none !important; }
+
+.plate { inset: 10px; padding: 12px 22px 0; }
+.top { display: flex; align-items: center; justify-content: space-between; height: 38px; }
+.add { padding: 2px 16px 2px 12px; font-size: calc(24px * var(--s)); opacity: 0; transform: translateX(-24px); transition: opacity .3s ease, transform .3s ease; }
+.add.on { opacity: 1; transform: none; }
+.add b { font-size: calc(28px * var(--s)); }
+.time { font-size: calc(104px * var(--s)); line-height: 1; letter-spacing: .01em; margin-top: 6px; text-transform: none; font-variant-numeric: tabular-nums; transform-origin: left center; white-space: nowrap; }
+.time i { font-style: normal; color: var(--accent); }
+.time.idle i { color: #5d6c9c; }
+.foot { position: absolute; left: 22px; right: 22px; bottom: 12px; display: flex; align-items: center; gap: 12px; }
+.hr { font-size: calc(20px * var(--s)); white-space: nowrap; }
+.bar { flex: 1; height: 8px; border-radius: 4px; }
+.bar .fill { border-radius: 4px; transition: width .6s ease; }
+.cap { font-size: calc(18px * var(--s)); font-weight: 700; white-space: nowrap; }
+.reduce-motion .add { transform: none; }

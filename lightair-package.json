@@ -1,0 +1,57 @@
+{
+ "id": "io.github.lightair-project.long-haul",
+ "name": "Long Haul",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A set for subathons and charity streams: alerts that show the time they add, a subathon timer, a donation goal with milestones, top supporters, an incentive wheel, recent events, chat, a ticker, a countdown and a link to give, in navy plates with marigold numbers.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/subathon"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/supporters"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/wheel"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}

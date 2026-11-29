@@ -1,0 +1,145 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Subathon",
+  "group": "Timer"
+ },
+ "startMinutes": {
+  "type": "number",
+  "label": "Starts with (minutes)",
+  "value": 120,
+  "min": 1,
+  "group": "Timer"
+ },
+ "perFollow": {
+  "type": "number",
+  "label": "Each follow adds (minutes)",
+  "value": 0.5,
+  "min": 0,
+  "group": "Timer"
+ },
+ "perSub": {
+  "type": "number",
+  "label": "Each subscription adds (minutes)",
+  "value": 2,
+  "min": 0,
+  "group": "Timer"
+ },
+ "perMoney": {
+  "type": "number",
+  "label": "Each 1 of money adds (minutes)",
+  "value": 0.1,
+  "min": 0,
+  "group": "Timer"
+ },
+ "perHundredBits": {
+  "type": "number",
+  "label": "Each 100 bits add (minutes)",
+  "value": 1,
+  "min": 0,
+  "group": "Timer"
+ },
+ "maxHours": {
+  "type": "number",
+  "label": "Never more than (hours, 0: no limit)",
+  "value": 72,
+  "min": 0,
+  "group": "Timer"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Test events add time",
+  "value": false,
+  "group": "Timer"
+ },
+ "hourWord": {
+  "type": "text",
+  "label": "Word before the hour",
+  "value": "Hour",
+  "group": "Timer"
+ },
+ "fromWord": {
+  "type": "text",
+  "label": "Word before who added time",
+  "value": "from",
+  "group": "Timer"
+ },
+ "pausedWord": {
+  "type": "text",
+  "label": "Word when paused",
+  "value": "paused",
+  "group": "Timer"
+ },
+ "readyWord": {
+  "type": "text",
+  "label": "Word before it starts",
+  "value": "Ready",
+  "group": "Timer"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "value": "",
+  "group": "Timer"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "value": "",
+  "group": "Timer"
+ },
+ "add5": {
+  "type": "button",
+  "label": "+5 minutes",
+  "value": "",
+  "group": "Timer"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "value": "",
+  "group": "Timer"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FFB627",
+  "group": "Look"
+ },
+ "currency": {
+  "type": "dropdown",
+  "label": "Currency sign",
+  "value": "$",
+  "options": {
+   "$": "$",
+   "€": "€",
+   "£": "£"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

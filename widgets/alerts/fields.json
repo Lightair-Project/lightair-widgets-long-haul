@@ -1,0 +1,270 @@
+{
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 8,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "showClock": {
+  "type": "checkbox",
+  "label": "Show the time it adds to the clock",
+  "value": true,
+  "group": "Clock"
+ },
+ "clockWords": {
+  "type": "text",
+  "label": "After the time",
+  "value": "to the clock",
+  "group": "Clock"
+ },
+ "perFollow": {
+  "type": "number",
+  "label": "Each follow adds (minutes)",
+  "value": 0.5,
+  "min": 0,
+  "group": "Clock"
+ },
+ "perSub": {
+  "type": "number",
+  "label": "Each subscription adds (minutes)",
+  "value": 2,
+  "min": 0,
+  "group": "Clock"
+ },
+ "perMoney": {
+  "type": "number",
+  "label": "Each 1 of money adds (minutes)",
+  "value": 0.1,
+  "min": 0,
+  "group": "Clock"
+ },
+ "perHundredBits": {
+  "type": "number",
+  "label": "Each 100 bits add (minutes)",
+  "value": 1,
+  "min": 0,
+  "group": "Clock"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Follow",
+  "group": "Follows"
+ },
+ "followLine": {
+  "type": "text",
+  "label": "Line under the name",
+  "value": "just followed",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Sub",
+  "group": "Subscriptions"
+ },
+ "subLine": {
+  "type": "text",
+  "label": "Line under the name",
+  "value": "subscribed",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Donation",
+  "group": "Donations"
+ },
+ "paidLine": {
+  "type": "text",
+  "label": "Line under the name",
+  "value": "donated to the cause",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Cheer",
+  "group": "Cheers"
+ },
+ "cheerLine": {
+  "type": "text",
+  "label": "Line under the name",
+  "value": "cheered",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Raid",
+  "group": "Raids"
+ },
+ "raidLine": {
+  "type": "text",
+  "label": "Line under the name",
+  "value": "is raiding with {viewers} viewers",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Channel point redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Redeem",
+  "group": "Channel point redeems"
+ },
+ "redeemLine": {
+  "type": "text",
+  "label": "Line under the name",
+  "value": "redeemed {reward}",
+  "group": "Channel point redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Channel point redeems"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FFB627",
+  "group": "Look"
+ },
+ "currency": {
+  "type": "dropdown",
+  "label": "Currency sign",
+  "value": "$",
+  "options": {
+   "$": "$",
+   "€": "€",
+   "£": "£"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

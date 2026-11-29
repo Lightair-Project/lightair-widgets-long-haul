@@ -1,0 +1,111 @@
+{
+ "cause": {
+  "type": "text",
+  "label": "Cause",
+  "value": "Paws & Paddles Rescue",
+  "group": "Goal"
+ },
+ "causeLabel": {
+  "type": "text",
+  "label": "Label",
+  "value": "Cause",
+  "group": "Goal"
+ },
+ "target": {
+  "type": "number",
+  "label": "Target",
+  "value": 5000,
+  "min": 1,
+  "group": "Goal"
+ },
+ "startAt": {
+  "type": "number",
+  "label": "Already raised",
+  "value": 0,
+  "min": 0,
+  "group": "Goal"
+ },
+ "bitsWorth": {
+  "type": "number",
+  "label": "Each 100 bits count as (money)",
+  "value": 1,
+  "min": 0,
+  "group": "Goal"
+ },
+ "milestones": {
+  "type": "textfield",
+  "label": "Milestones (one per line: amount | what happens)",
+  "value": "500 | Chat picks the next snack\n1000 | Karaoke round\n2000 | Pie in the face\n3000 | Cat hat for the next hour\n4000 | Bramble dyes their hair teal",
+  "group": "Goal"
+ },
+ "atWord": {
+  "type": "text",
+  "label": "Word before a milestone's amount",
+  "value": "At",
+  "group": "Goal"
+ },
+ "doneLine": {
+  "type": "text",
+  "label": "When every milestone is reached",
+  "value": "Every milestone reached",
+  "group": "Goal"
+ },
+ "ofWord": {
+  "type": "text",
+  "label": "Word between raised and target",
+  "value": "of",
+  "group": "Goal"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Goal"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Start counting again",
+  "group": "Goal"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#FFB627",
+  "group": "Look"
+ },
+ "currency": {
+  "type": "dropdown",
+  "label": "Currency sign",
+  "value": "$",
+  "options": {
+   "$": "$",
+   "€": "€",
+   "£": "£"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 50,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
